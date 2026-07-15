@@ -1,0 +1,206 @@
+{
+  "version": 3,
+  "mode": "activeTab",
+  "rootTabId": 101,
+  "startedAt": 1783920000000,
+  "stoppedAt": 1783920015000,
+  "durationSeconds": 15,
+  "events": [
+    {
+      "type": "tabFocus",
+      "windowId": 1,
+      "timestamp": 1783920000000,
+      "tabId": 101,
+      "relativeTime": 0
+    },
+    {
+      "type": "click",
+      "selector": "button.checkout",
+      "text": "Checkout",
+      "timestamp": 1783920002500,
+      "tabId": 101,
+      "relativeTime": 2500,
+      "eventId": "action-1783920000000-1"
+    },
+    {
+      "type": "console",
+      "level": "error",
+      "message": "Checkout failed",
+      "timestamp": 1783920003000,
+      "tabId": 101,
+      "relativeTime": 3000,
+      "triggeredByActionId": "action-1783920000000-1"
+    },
+    {
+      "type": "jsError",
+      "message": "Cannot read properties of undefined",
+      "source": "https://example.test/app.js",
+      "lineno": 42,
+      "colno": 13,
+      "stack": "TypeError: Cannot read properties of undefined\n    at checkout (https://example.test/app.js:42:13)",
+      "timestamp": 1783920003200,
+      "tabId": 101,
+      "relativeTime": 3200
+    },
+    {
+      "type": "network",
+      "source": "fetch",
+      "method": "POST",
+      "url": "https://example.test/api/checkout",
+      "requestHeaders": {
+        "content-type": "application/json"
+      },
+      "requestBody": "{\"sku\":\"demo-1\"}",
+      "responseHeaders": {
+        "content-type": "application/json"
+      },
+      "responseBody": "{\"error\":\"payment unavailable\"}",
+      "statusCode": 500,
+      "durationMs": 184,
+      "error": "",
+      "timestamp": 1783920003300,
+      "tabId": 101,
+      "relativeTime": 3300,
+      "triggeredByActionId": "action-1783920000000-1"
+    },
+    {
+      "type": "tabBlur",
+      "windowId": 1,
+      "timestamp": 1783920015000,
+      "tabId": 101,
+      "relativeTime": 15000
+    }
+  ],
+  "replayEventCount": 25,
+  "replayTabs": [
+    {
+      "tabId": 101,
+      "title": "Checkout - Example",
+      "url": "https://example.test/checkout",
+      "eventCount": 25,
+      "status": {
+        "started": true,
+        "startError": null,
+        "lastBatchAt": 1783920009000,
+        "lastBatchSize": 25,
+        "storageError": null
+      }
+    }
+  ],
+  "replayStatus": {
+    "started": true,
+    "startError": null,
+    "lastBatchAt": 1783920009000,
+    "lastBatchSize": 25,
+    "storageError": null
+  },
+  "tabs": [
+    {
+      "tabId": 101,
+      "url": "https://example.test/checkout",
+      "title": "Checkout - Example",
+      "events": [
+        {
+          "type": "tabFocus",
+          "windowId": 1,
+          "timestamp": 1783920000000,
+          "tabId": 101,
+          "relativeTime": 0
+        },
+        {
+          "type": "click",
+          "selector": "button.checkout",
+          "text": "Checkout",
+          "timestamp": 1783920002500,
+          "tabId": 101,
+          "relativeTime": 2500,
+          "eventId": "action-1783920000000-1"
+        },
+        {
+          "type": "console",
+          "level": "error",
+          "message": "Checkout failed",
+          "timestamp": 1783920003000,
+          "tabId": 101,
+          "relativeTime": 3000,
+          "triggeredByActionId": "action-1783920000000-1"
+        },
+        {
+          "type": "jsError",
+          "message": "Cannot read properties of undefined",
+          "source": "https://example.test/app.js",
+          "lineno": 42,
+          "colno": 13,
+          "stack": "TypeError: Cannot read properties of undefined\n    at checkout (https://example.test/app.js:42:13)",
+          "timestamp": 1783920003200,
+          "tabId": 101,
+          "relativeTime": 3200
+        },
+        {
+          "type": "network",
+          "source": "fetch",
+          "method": "POST",
+          "url": "https://example.test/api/checkout",
+          "requestHeaders": {
+            "content-type": "application/json"
+          },
+          "requestBody": "{\"sku\":\"demo-1\"}",
+          "responseHeaders": {
+            "content-type": "application/json"
+          },
+          "responseBody": "{\"error\":\"payment unavailable\"}",
+          "statusCode": 500,
+          "durationMs": 184,
+          "error": "",
+          "timestamp": 1783920003300,
+          "tabId": 101,
+          "relativeTime": 3300,
+          "triggeredByActionId": "action-1783920000000-1"
+        },
+        {
+          "type": "tabBlur",
+          "windowId": 1,
+          "timestamp": 1783920015000,
+          "tabId": 101,
+          "relativeTime": 15000
+        }
+      ],
+      "replay": {
+        "events": [],
+        "eventCount": 25,
+        "truncated": false,
+        "truncatedReason": null
+      },
+      "screenshotBase64": "data:image/png;base64,iVBORw0KGgo=",
+      "screenshotError": null,
+      "screenshot": {
+        "dataUrl": "data:image/png;base64,iVBORw0KGgo=",
+        "reason": "error",
+        "eventType": "jsError",
+        "severity": "jsError",
+        "capturedAt": 1783920003500,
+        "error": null
+      }
+    }
+  ],
+  "summary": {
+    "tabCount": 1,
+    "totalEvents": 6,
+    "totalReplayEvents": 25
+  },
+  "screenshots": [
+    {
+      "tabId": 101,
+      "title": "Checkout - Example",
+      "url": "https://example.test/checkout",
+      "dataUrl": "data:image/png;base64,iVBORw0KGgo=",
+      "reason": "error",
+      "eventType": "jsError",
+      "severity": "jsError",
+      "capturedAt": 1783920003500
+    }
+  ],
+  "screenshotBase64": "data:image/png;base64,iVBORw0KGgo=",
+  "screenshotError": null,
+  "aiExplanation": null
+}

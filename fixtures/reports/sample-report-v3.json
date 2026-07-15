@@ -1,0 +1,107 @@
+{
+  "version": 3,
+  "mode": "activeTab",
+  "rootTabId": 101,
+  "startedAt": 1783920000000,
+  "stoppedAt": 1783920015000,
+  "durationSeconds": 15,
+  "events": [
+    {
+      "type": "tabFocus",
+      "windowId": 1,
+      "timestamp": 1783920000000,
+      "tabId": 101,
+      "relativeTime": 0
+    },
+    {
+      "type": "click",
+      "selector": "button.checkout",
+      "text": "Checkout",
+      "timestamp": 1783920002500,
+      "tabId": 101,
+      "relativeTime": 2500,
+      "eventId": "action-1783920000000-1"
+    },
+    {
+      "type": "jsError",
+      "message": "Cannot read properties of undefined",
+      "source": "https://example.test/app.js",
+      "lineno": 42,
+      "colno": 13,
+      "stack": "TypeError: Cannot read properties of undefined\n    at checkout (https://example.test/app.js:42:13)",
+      "timestamp": 1783920003200,
+      "tabId": 101,
+      "relativeTime": 3200
+    }
+  ],
+  "tabs": [
+    {
+      "tabId": 101,
+      "url": "https://example.test/checkout",
+      "title": "Checkout - Example",
+      "events": [
+        {
+          "type": "tabFocus",
+          "windowId": 1,
+          "timestamp": 1783920000000,
+          "tabId": 101,
+          "relativeTime": 0
+        },
+        {
+          "type": "click",
+          "selector": "button.checkout",
+          "text": "Checkout",
+          "timestamp": 1783920002500,
+          "tabId": 101,
+          "relativeTime": 2500,
+          "eventId": "action-1783920000000-1"
+        },
+        {
+          "type": "jsError",
+          "message": "Cannot read properties of undefined",
+          "source": "https://example.test/app.js",
+          "lineno": 42,
+          "colno": 13,
+          "stack": "TypeError: Cannot read properties of undefined\n    at checkout (https://example.test/app.js:42:13)",
+          "timestamp": 1783920003200,
+          "tabId": 101,
+          "relativeTime": 3200
+        }
+      ],
+      "screenshotBase64": "data:image/png;base64,iVBORw0KGgo=",
+      "screenshot": {
+        "dataUrl": "data:image/png;base64,iVBORw0KGgo=",
+        "reason": "error",
+        "eventType": "jsError",
+        "severity": "jsError",
+        "capturedAt": 1783920003500,
+        "error": null
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "tabId": 101,
+      "title": "Checkout - Example",
+      "url": "https://example.test/checkout",
+      "dataUrl": "data:image/png;base64,iVBORw0KGgo=",
+      "reason": "error",
+      "eventType": "jsError",
+      "severity": "jsError",
+      "capturedAt": 1783920003500
+    }
+  ],
+  "replayTabs": [
+    {
+      "tabId": 101,
+      "title": "Checkout - Example",
+      "url": "https://example.test/checkout",
+      "eventCount": 3
+    }
+  ],
+  "summary": {
+    "tabCount": 1,
+    "totalEvents": 3,
+    "totalReplayEvents": 3
+  }
+}

@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: bug-black-box-backend
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/bug_black_box}
+    username: ${SPRING_DATASOURCE_USERNAME:bug_black_box}
+    password: ${SPRING_DATASOURCE_PASSWORD:bug_black_box}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+report:
+  storage:
+    base-dir: ./data/reports
+  upload:
+    max-compressed-bytes: 10485760
+    max-decompressed-bytes: 26214400
+  retention:
+    days: 30
+  cleanup:
+    enabled: true
+    fixed-delay-ms: 86400000
+  viewer:
+    base-path: /reports
