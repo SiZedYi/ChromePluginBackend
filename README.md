@@ -81,7 +81,33 @@ SPRING_DATASOURCE_USERNAME=bug_black_box
 SPRING_DATASOURCE_PASSWORD=bug_black_box
 ```
 
-## Run PostgreSQL
+## Run With Docker
+
+From the repository root:
+
+```bash
+docker compose up --build
+```
+
+The backend is available at `http://localhost:8080`.
+
+Dozzle is available at `http://localhost:8081` for viewing container logs.
+
+To run in the background:
+
+```bash
+docker compose up -d --build
+```
+
+To stop the containers:
+
+```bash
+docker compose down
+```
+
+PostgreSQL data is stored in the `postgres-data` Docker volume. Uploaded report files are stored in the `report-data` Docker volume.
+
+## Run PostgreSQL Only
 
 From the repository root:
 

@@ -1,0 +1,49 @@
+services:
+  dozzle:
+    image: amir20/dozzle:latest
+    container_name: bug-black-box-dozzle
+    ports:
+      - "8081:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - dozzle-data:/data
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bug-black-box-backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/bug_black_box
+      SPRING_DATASOURCE_USERNAME: bug_black_box
+      SPRING_DATASOURCE_PASSWORD: bug_black_box
+      REPORT_STORAGE_BASE_DIR: /app/data/reports
+    ports:
+      - "8080:8080"
+    volumes:
+      - report-data:/app/data/reports
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: bug-black-box-postgres
+    environment:
+      POSTGRES_DB: bug_black_box
+      POSTGRES_USER: bug_black_box
+      POSTGRES_PASSWORD: bug_black_box
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bug_black_box -d bug_black_box"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  dozzle-data:
+  postgres-data:
+  report-data:
