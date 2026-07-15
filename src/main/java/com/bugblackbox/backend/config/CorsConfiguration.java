@@ -13,7 +13,7 @@ public class CorsConfiguration implements WebMvcConfigurer {
   @Override
   public void addCorsMappings(CorsRegistry registry) {
     registry.addMapping("/api/**")
-        .allowedOriginPatterns(RENDER_ORIGIN_PATTERN, CHROME_EXTENSION_ORIGIN)
+        .allowedOriginPatterns('*')
         .allowedMethods(
             HttpMethod.GET.name(),
             HttpMethod.POST.name(),
